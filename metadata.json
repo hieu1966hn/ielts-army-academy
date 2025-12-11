@@ -1,0 +1,7 @@
+{
+  "name": "IELTS Army Academy",
+  "description": "An intelligent IELTS preparation platform. Features AI-powered writing grading, reading practice, and user progress tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
